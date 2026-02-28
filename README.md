@@ -58,8 +58,8 @@ A production-ready MCP (Model Context Protocol) server that enables **Google Gem
 ### Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/blender-mcp-v2.git
-cd blender-mcp-v2
+git clone https://github.com/mezallastudio/antigravity-blender-mcp.git
+cd antigravity-blender-mcp
 ```
 
 ### Step 2: Install Node Dependencies
